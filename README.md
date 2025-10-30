@@ -1,0 +1,1 @@
+﻿Offline bundle for finnts
